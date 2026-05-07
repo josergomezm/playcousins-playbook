@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── CloudPulse base layer ─────────────────────────────────────────────── */
+@layer base {
+  html {
+    background-color: #F8FAFC;
+    color: #0F172A;
+    font-family: "DM Sans", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+
+  code, pre, kbd, samp {
+    font-family: "Roboto Mono", ui-monospace, monospace;
+  }
+}
+
+/* ── CloudPulse component utilities ───────────────────────────────────── */
+@layer components {
+  /* Focus ring — consistent across all interactive elements */
+  .cp-focus {
+    @apply focus:outline-none focus:ring-2 focus:ring-cp-primary/20 focus:border-cp-primary;
+  }
+
+  /* Overline text */
+  .cp-overline {
+    @apply font-body text-[11px] font-bold uppercase tracking-[0.1em] text-cp-ink-soft;
+  }
+
+  /* Code block */
+  .cp-code {
+    @apply font-mono text-[14px] bg-cp-bg border border-cp-border rounded-cp-sm px-2 py-0.5 text-cp-ink;
+  }
+
+  /* Status dot indicator */
+  .cp-dot-healthy  { @apply w-2 h-2 rounded-full bg-green-500 inline-block; }
+  .cp-dot-degraded { @apply w-2 h-2 rounded-full bg-yellow-400 inline-block; }
+  .cp-dot-down     { @apply w-2 h-2 rounded-full bg-red-500 inline-block; }
+}

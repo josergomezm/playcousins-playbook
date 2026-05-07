@@ -1,0 +1,5 @@
+export { default as CpButton } from './CpButton.vue'
+export { default as CpCard }   from './CpCard.vue'
+export { default as CpInput }  from './CpInput.vue'
+export { default as CpChip }   from './CpChip.vue'
+export { default as CpBadge }  from './CpBadge.vue'
